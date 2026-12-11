@@ -4,6 +4,8 @@ A sample PostgreSQL data model and reporting pack for an office-leasing brokerag
 
 > **This is a learning and portfolio sample.** All data is generated and fictional ("Client 0001", "Building 01", "BD Exec 1"). The schema was written from scratch for this repository and is not taken from any employer's or client's system.
 
+![Referrals win more office-leasing mandates](docs/win_rate_by_source.svg)
+
 ## The flow it models
 
 ~~~
